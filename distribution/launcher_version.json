@@ -1,11 +1,11 @@
 {
-  "version": "0.3.27",
-  "notes": "Экран запуска показывает проверку обновлений, прогресс скачивания и установку. После обновления лаунчер автоматически перезапускается.",
-  "setup_name": "SolarSetup-0.3.27.exe",
-  "launcher_exe_name": "SolarLauncher-0.3.27.exe",
-  "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup-0.3.27.exe",
-  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.27.exe",
-  "setup_sha256": "7c50ae5ec533b3dba6265cdd6c20cea60a1302317456cfbf0542b4fc4f195408",
-  "launcher_sha256": "dfa7f1311e8cf225a7c0e033a207a8638f05af76b24c3384f004b6fd8f29ad01",
+  "version": "0.3.32",
+  "notes": "Обновлён сертификат сервиса аккаунтов. Вход и регистрация через Radmin VPN снова доступны.",
+  "setup_name": "SolarSetup-0.3.32.exe",
+  "launcher_exe_name": "SolarLauncher-0.3.32.exe",
+  "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup-0.3.32.exe",
+  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.32.exe",
+  "setup_sha256": "4d1b4b547b9c03de7bdef71bb5d803fbff9747b25253d06a712dac7459b1b210",
+  "launcher_sha256": "4b9aa293f2bd7921a7d435ac9dfa7a0afe5ffbf14f8ce7d9e3bad18aa0ca162c",
   "release_page": "https://github.com/Steepinn/solar-s3-client/releases/tag/solar-launcher"
 }
