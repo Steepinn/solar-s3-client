@@ -534,22 +534,28 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/onceuponastroll-fabric-1.21.1-1.10.0.jar"
     },
     {
-      "path": "particle-rain-3.0.5.jar",
-      "sha256": "4cc0ff16a6782ec4630ec4145b1999e86af58db1c253f75effb75e7d2569d851",
-      "size": 585885,
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/particle-rain-3.0.5.jar"
-    },
-    {
       "path": "particle_core-0.3.3+1.21.jar",
       "sha256": "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4",
       "size": 147812,
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/particle_core-0.3.3%2B1.21.jar"
     },
     {
+      "path": "particle-rain-3.0.5.jar",
+      "sha256": "4cc0ff16a6782ec4630ec4145b1999e86af58db1c253f75effb75e7d2569d851",
+      "size": 585885,
+      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/particle-rain-3.0.5.jar"
+    },
+    {
       "path": "Ping-Wheel-1.12.2-fabric-1.21.1.jar",
       "sha256": "9ba63ca5f33c86d0ce3aec2b04fafcc2fbcb8e705e46a7be20ff66382331c3e3",
       "size": 152703,
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/Ping-Wheel-1.12.2-fabric-1.21.1.jar"
+    },
+    {
+      "path": "plasmovoice-fabric-1.21.1-2.1.17.jar",
+      "size": 12365966,
+      "sha256": "46e1a4ae51786457712991ba05bf573e2d11331aeadb63b7d108839def022a2b",
+      "url": "https://cdn.modrinth.com/data/1bZhdhsH/versions/6Q2QmcUp/plasmovoice-fabric-1.21.1-2.1.17.jar"
     },
     {
       "path": "player-animation-lib-fabric-2.0.4+1.21.1.jar",
@@ -574,6 +580,12 @@
       "size": 1109797,
       "sha256": "75b6d7dee0c49d8c5b9bc395cf54fc11806da862498e2bd97a5b6c94c49073e9",
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/T3Kex73T/PuzzlesLib-v21.1.15-1.21.1-Fabric.jar"
+    },
+    {
+      "path": "pv-addon-soundphysics-1.1.2.jar",
+      "size": 16176,
+      "sha256": "cd7af450fbc5612674149476b8142392a8040f3961c222c653ecfd6f13f81615",
+      "url": "https://cdn.modrinth.com/data/K1y8brkJ/versions/kmyhU2jp/pv-addon-soundphysics-1.1.2.jar"
     },
     {
       "path": "Quick Skin - Fabric - 1.21.1-4.0.0.jar",
@@ -648,12 +660,6 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/shippy-ships-1.0.8-FABRIC-MC-1.21.1.jar"
     },
     {
-      "path": "simpleradio-fabric-1.21.1-4.4.7.9.jar",
-      "sha256": "9bea79558e9c2fb0aeddbeb04f75fa76b395466662daefa1ff7bb13bf63be052",
-      "size": 997225,
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/simpleradio-fabric-1.21.1-4.4.7.9.jar"
-    },
-    {
       "path": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
       "size": 1914438,
       "sha256": "af04f7c2d59aa72ff8c872a348b0e0eef65d25e1ae73bfe2abac0732a6709814",
@@ -690,16 +696,16 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/sodium-fabric-0.8.12%2Bmc1.21.1.jar"
     },
     {
-      "path": "solar-bumblezone-7.16.0-1.21.1-fabric.jar",
-      "sha256": "b0d9d5222e9ea4152db7ad001c8c79ec6adf7ec9d45c398efeeba7b7b18f6da1",
-      "size": 69588634,
-      "url": "https://github.com/Steepinn/solar-s3-client/releases/download/pack-mods/solar-bumblezone-7.16.0-1.21.1-fabric.jar"
-    },
-    {
       "path": "solar_ui_ru-1.0.24.jar",
       "sha256": "157a0c278287712b4e3b1f1c8c8fb93f5b015ba66ab7453ab1a3bed0f2d143eb",
       "size": 1615582,
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/solar_ui_ru-1.0.24.jar"
+    },
+    {
+      "path": "solar-bumblezone-7.16.0-1.21.1-fabric.jar",
+      "sha256": "b0d9d5222e9ea4152db7ad001c8c79ec6adf7ec9d45c398efeeba7b7b18f6da1",
+      "size": 69588634,
+      "url": "https://github.com/Steepinn/solar-s3-client/releases/download/pack-mods/solar-bumblezone-7.16.0-1.21.1-fabric.jar"
     },
     {
       "path": "solarauth-1.1.6.jar",
@@ -828,22 +834,10 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/untitledduckmod-1.6.0-fabric-1.21.1.jar"
     },
     {
-      "path": "vcinteraction-fabric-1.21.1-1.0.8.jar",
-      "sha256": "692ff228cdd397e5690f09881704b6c11e655b609dd0b17fc0a99846dc232a24",
-      "size": 449735,
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/vcinteraction-fabric-1.21.1-1.0.8.jar"
-    },
-    {
       "path": "VisualWorkbench-v21.1.1-1.21.1-Fabric.jar",
       "size": 80510,
       "sha256": "198e9b3e7a86718354319dadeb26df71cd4d55163f21b826baeb4ccafff54a1d",
       "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/fGXmFJ8q/VisualWorkbench-v21.1.1-1.21.1-Fabric.jar"
-    },
-    {
-      "path": "voicechat-fabric-1.21.1-2.6.12.jar",
-      "sha256": "24950f92c4afdcbd39f1421320d9daa2261c074589885a41e88b8944462fc29a",
-      "size": 5341263,
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/voicechat-fabric-1.21.1-2.6.12.jar"
     },
     {
       "path": "waterframes-FABRIC-mc1.21.1-v2.1.22.jar",
@@ -852,28 +846,22 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/waterframes-FABRIC-mc1.21.1-v2.1.22.jar"
     },
     {
-      "path": "watermedia-2.1.37.jar",
-      "sha256": "cdd8e1b50e4dee0892c5ed02724cea6b1a74d2b718c7e974c9cfc0efa8c10389",
-      "size": 37046674,
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/watermedia-2.1.37.jar"
-    },
-    {
       "path": "watermedia_youtube_plugin-2.1.2.jar",
       "size": 3830072,
       "sha256": "95c2841103b4d1e0c222f29b49d9500c0d5306772aa18c6eb11925be6ff7507e",
       "url": "https://mediafilez.forgecdn.net/files/7543/999/watermedia_youtube_plugin-2.1.2.jar"
     },
     {
+      "path": "watermedia-2.1.37.jar",
+      "sha256": "cdd8e1b50e4dee0892c5ed02724cea6b1a74d2b718c7e974c9cfc0efa8c10389",
+      "size": 37046674,
+      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/watermedia-2.1.37.jar"
+    },
+    {
       "path": "watervision-FB-mc1.21.1-v0.1.0-alpha.jar",
       "sha256": "e60f274d66309909d4fb7cb610df4a31aed76b15fd4f37aad79461abcc82ba20",
       "size": 82210,
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/watervision-FB-mc1.21.1-v0.1.0-alpha.jar"
-    },
-    {
-      "path": "wiretap-1.3.0+1.21.1.fabric.jar",
-      "sha256": "2ce5b02933792b7e8decebb87a4e794d3a98db1ca310be50dceab6d48c93c586",
-      "size": 398644,
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/wiretap-1.3.0%2B1.21.1.fabric.jar"
     },
     {
       "path": "worldweaver-21.0.13.jar",
@@ -936,5 +924,5 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar"
     }
   ],
-  "revision": 1795999642546
+  "revision": 1796065429045
 }
