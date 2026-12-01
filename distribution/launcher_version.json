@@ -1,11 +1,11 @@
 {
-  "version": "0.3.42",
-  "notes": "Перенос клавиш лаунчера в Plasmo Voice, O для отключения микрофона и более плавная анимация закрытия.",
-  "setup_name": "SolarSetup-0.3.42.exe",
-  "launcher_exe_name": "SolarLauncher-0.3.42.exe",
-  "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup-0.3.42.exe",
-  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.42.exe",
-  "setup_sha256": "c384269a0d83347a0c2cbcfa5e996bc561fa3c6adc5efb3461af926acd6e2def",
-  "launcher_sha256": "6387fe42fcbf18169b5ff0bb3f6339659426d949e6594369ecb72cbc56699cd8",
+  "version": "0.3.43",
+  "notes": "Исправлен перенос клавиш в Plasmo Voice. Изменения в игре сохраняются до повторного применения клавиш в лаунчере.",
+  "setup_name": "SolarSetup-0.3.43.exe",
+  "launcher_exe_name": "SolarLauncher-0.3.43.exe",
+  "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup-0.3.43.exe",
+  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.43.exe",
+  "setup_sha256": "01bd02f1450cb5b248da52115df5af1681f2d88a1c7d18a13fd810181d77419b",
+  "launcher_sha256": "ceb0c5be838243f83b283483caefb0223afcc93ef700a34e1823a19a7e8175c0",
   "release_page": "https://github.com/Steepinn/solar-s3-client/releases/tag/solar-launcher"
 }
