@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": 1795751940,
+  "updated_at": 1796091627,
   "items": [
     {
       "id": "01c38121",
@@ -157,6 +157,20 @@
       "description": "Добавляет физику предметам которые вы выбросили.",
       "recommended_by": "Steepy3",
       "added_at": 1795751939,
+      "image": "",
+      "auto_install": false,
+      "has_dependency": false
+    },
+    {
+      "id": "d4ea3578",
+      "type": "mod",
+      "name": "Xaeros World Map",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2",
+      "file": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "description": "Добавляет обычную карту по нажатию на кнопку. (не миникарта)",
+      "recommended_by": "Steepy3",
+      "added_at": 1796086974,
       "image": "",
       "auto_install": false,
       "has_dependency": false
