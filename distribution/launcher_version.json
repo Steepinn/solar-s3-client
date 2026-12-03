@@ -1,11 +1,11 @@
 {
-  "version": "0.3.43",
-  "notes": "Исправлен перенос клавиш в Plasmo Voice. Изменения в игре сохраняются до повторного применения клавиш в лаунчере.",
+  "version": "0.3.44",
+  "notes": "??????? ??????????? ??????????? ?? ????????? ????? ??????? SOLAR.",
   "setup_name": "SolarSetup-0.3.43.exe",
-  "launcher_exe_name": "SolarLauncher-0.3.43.exe",
+  "launcher_exe_name": "SolarLauncher-0.3.44.exe",
   "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup-0.3.43.exe",
-  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.43.exe",
+  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.44.exe",
   "setup_sha256": "01bd02f1450cb5b248da52115df5af1681f2d88a1c7d18a13fd810181d77419b",
-  "launcher_sha256": "ceb0c5be838243f83b283483caefb0223afcc93ef700a34e1823a19a7e8175c0",
+  "launcher_sha256": "3ce17395cb213785dbd786e291d270a6765342e7ae0719cffcd9b1dc98fefcd9",
   "release_page": "https://github.com/Steepinn/solar-s3-client/releases/tag/solar-launcher"
 }
