@@ -738,10 +738,10 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/solardiary-1.3.18.jar"
     },
     {
-      "path": "solardiscs-1.0.3.jar",
-      "size": 65767,
-      "sha256": "c792cbde21f60271499257b382d08a3613be7eb50071f5902597a0b8dd288add",
-      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/solardiscs-1.0.3.jar"
+      "path": "solardiscs-1.0.4.jar",
+      "size": 70705,
+      "sha256": "f7dc8b759fd63c43909f04f3d13df9faaa6081fb465170dfa00687d61c03e6bd",
+      "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/solardiscs-1.0.4.jar"
     },
     {
       "path": "solarfoodcompat-1.0.0.jar",
@@ -942,7 +942,7 @@
       "url": "https://raw.githubusercontent.com/Steepinn/solar-s3-client/main/distribution/pack-jars/YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar"
     }
   ],
-  "revision": 1796765972041,
+  "revision": 1796773042303,
   "required_resource_packs": [
     {
       "size": 1148267,
