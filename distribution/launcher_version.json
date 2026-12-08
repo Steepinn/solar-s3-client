@@ -1,11 +1,9 @@
 {
-  "version": "0.3.44",
-  "notes": "Public game server endpoint updated.",
-  "setup_name": "SolarSetup-0.3.43.exe",
-  "launcher_exe_name": "SolarLauncher-0.3.44.exe",
-  "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup-0.3.43.exe",
-  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.44.exe",
-  "setup_sha256": "01bd02f1450cb5b248da52115df5af1681f2d88a1c7d18a13fd810181d77419b",
-  "launcher_sha256": "3ce17395cb213785dbd786e291d270a6765342e7ae0719cffcd9b1dc98fefcd9",
+  "version": "0.3.47",
+  "notes": "Обновление через авто-загрузку SolarLauncher.exe.",
+  "setup_name": "SolarSetup.exe",
+  "launcher_exe_name": "SolarLauncher-0.3.47.exe",
+  "launcher_download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarLauncher-0.3.47.exe",
+  "download_url": "https://github.com/Steepinn/solar-s3-client/releases/download/solar-launcher/SolarSetup.exe",
   "release_page": "https://github.com/Steepinn/solar-s3-client/releases/tag/solar-launcher"
 }
